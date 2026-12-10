@@ -7,19 +7,19 @@
 <p>This is an early test of Ichnogram by Calstead Studios, used by a small group invited to try it. It is not for real classes yet. Last updated December 10, 2026.</p>
 <h2>What it keeps</h2>
 <ul>
-<li>The name you type and whether you signed in as a teacher or a student. If you were given a test account, also its email address and a scrambled form of its password (the password itself is never stored).</li>
+<li>The name you type and whether you signed in as a teacher or a student. If you made an account, also its email address and a scrambled form of its password (the password itself is never stored). The email is used to log you in and, if the server asks, to send one message to confirm the address. Nothing else is sent to it.</li>
 <li>Classes, join codes, assignments and announcements that teachers make, including each assignment's instructions, due date and points.</li>
 <li>When a teacher imports a worksheet PDF: the PDF is read on the teacher's own device and is not uploaded or kept. Only the problems cut out of it (as pictures, with any words read from them) are saved in the assignment.</li>
 <li>Your handwriting on each problem as a recording: every stroke's position and timing, the pen's pressure and tilt when the device reports them, erasing, undo and redo, when you left the page and came back, and the window size.</li>
 <li>When work was saved and handed in.</li>
-<li>Grades and comments a teacher gives on a student's work.</li>
+<li>Grades (a total and a score for each problem) and comments a teacher gives on a student's work.</li>
 </ul>
 <h2>The recording kit</h2>
 <p>The <b>Recording kit</b> page asks testers to write practice problems, some solved and some copied on purpose, to test how Ichnogram reads writing. Those recordings, and the initials you choose to type, stay in your browser. Nothing is sent anywhere unless you download the file and send it yourself. <b>Delete all from this browser</b> removes them.</p>
 <h2>Reading the writing</h2>
 <p>Ichnogram reads each handed-in recording in your browser for patterns such as erasing, pauses, the order lines were written in and time away from the page, and shows the teacher reasons worth checking in the replay. The student sees the same reading on their handed-in work. It is a draft, it never decides anything, and it is never proof of copying.</p>
 <h2>AI grading help</h2>
-<p>A teacher can add an answer key to an assignment: worked solutions and the methods taught in class. Only the teacher sees it. When the teacher presses <b>Check with AI</b> in the grader, Ichnogram sends a picture of that student's finished writing on that problem, the problem, the answer key and the methods to Anthropic, the company that makes the Claude AI, which reads it and sends back a suggested score, notes on each step and whether the method matches what was taught. The student's name is not sent, and the recording's timing is not sent. Anthropic does not use this to train its AI. The reading is saved with the work and is only a suggestion: the teacher sets every grade. Once the work is graded, the student sees the same reading. Nothing is sent to Anthropic unless the teacher presses the button.</p>
+<p>A teacher can add an answer key to an assignment: worked solutions and the methods taught in class. Only the teacher sees it. When the teacher presses <b>Check with AI</b> in the grader, Ichnogram sends a picture of that student's finished writing on that problem, the problem, the answer key and the methods to Anthropic, the company that makes the Claude AI, which reads it and sends back a suggested score, notes on each step, where the first mistake was and how it carried, and whether the method matches what was taught. The student's name is not sent, and the recording's timing is not sent. Anthropic does not use this to train its AI. The reading is saved with the work and is only a suggestion: the teacher sets every grade. Once the work is graded, the student sees the same reading. Nothing is sent to Anthropic unless the teacher presses the button.</p>
 <h2>Class comparison</h2>
 <p>To read how a problem was written, Ichnogram compares it with the rest of the class on the same problem. It saves only class-wide numbers with the assignment, such as the share of students who erased and the middle writing time, and only once at least 4 students have handed in, so no one student's numbers can be picked out. Students in the class can see these numbers, because their own reading uses them.</p>
 <h2>What it never records</h2>
@@ -29,7 +29,7 @@
 <h2>Where it's kept</h2>
 <p>With Supabase, a database service, on servers in the eastern United States. Nothing is sold. Nothing is shared with anyone else, except the pictures a teacher sends to Anthropic for an AI check, as above.</p>
 <h2>Deleting it</h2>
-<p>Tap <b>Delete my data</b> in the app at any time (for a test account, ask the person who invited you). That removes your name and everything you wrote; for a teacher, it also removes their classes, assignments, answer keys, announcements, and the work, grades and AI checks in those classes. A teacher can take a student off a class roster; the student's work stays until the class or the student is deleted. All test data will be deleted when the test ends.</p>
+<p>Tap <b>Delete my data</b> in the app at any time (accounts and name-only sign-ins alike). That removes your name and everything you wrote; for a teacher, it also removes their classes, assignments, answer keys, announcements, and the work, grades and AI checks in those classes. A teacher can take a student off a class roster; the student's work stays until the class or the student is deleted. In a class's <b>Settings</b>, a teacher can <b>Delete student work</b> at the end of the term (every student's writing, recordings, hand-ins, grades and AI checks in that class, and the roster) or delete the whole class. Neither can be undone. All test data will be deleted when the test ends.</p>
 <h2>Questions</h2>
 <p>Ask the person who invited you to the test.</p>
 <p><a href="./">Back to Ichnogram</a></p>
